@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="A guided, offline-ready session for the LEAN-PREP home resistance program.">
+<meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12201c" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-title" content="LEAN-PREP">
+<title>LEAN-PREP session</title>
+<script src="https.js"></script>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home">LEAN-PREP</a>
+  <nav aria-label="Main"><a href="#history">History</a><a href="#about">About</a></nav>
+</header>
+<div id="update" class="update" hidden><span>A new version is ready.</span><button type="button" id="update-btn" class="small">Update</button></div>
+<main id="app" tabindex="-1"><noscript>This app needs JavaScript.</noscript></main>
+<div id="live" class="sr" role="status" aria-live="polite"></div>
+</body>
+</html>
