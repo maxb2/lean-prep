@@ -8,7 +8,8 @@ const ASSETS = [
 ];
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS.map((a) => new Request(a, { cache: 'reload' })))));
+  // The query avoids stale copies from a CDN cache, so one version never mixes with another.
+  event.waitUntil(caches.open(CACHE).then((c) => c.addAll(ASSETS.map((a) => new Request(`${a}?v=${VERSION}`, { cache: 'reload' })))));
 });
 
 self.addEventListener('activate', (event) => {
